@@ -85,7 +85,7 @@ The input file has the following form and is assumed to be named `input_HOS-NWT.
 * `toler` gives the tolerance of the adaptative Runge-Kutta scheme
 * `f_out` gives the output frequency (in Hz)
 
-### Output files
+## Output files
 
 Depending on the choices (0 to disable output) made in the input file (see above), different output files are created. They are created in a specific folder `Results` with a specific format dedicated to Tecplot visualization.
 
@@ -97,20 +97,6 @@ The parameter `idim` specifies if output are dimensional(=1) or nondimensional(=
 * `wmk_motion.dat` gives the wavemaker motion as function of time: iwmk=1
 * `probes.dat` gives the free surface elevation at specific location given in file `prob.inp`: i_prob=1
 * `modes_HOS_SWENSE.dat` gives the file containing modal information of volumic HOS field for visualization,physical interpretation of wavefield... or possible coupling between HOS and wave-structure interactions model for instance (SWENS method): see post-processing section: i_sw=1
-
-## Post-processing
-
-Typical post-processing will be provided in next future
-
-### Description of kinematics inside fluid domain
-
-`modes_HOS_SWENSE.dat`
-
-Velocity field, pressure field...
-
-SWENS method...
-
-Reference
 
 ## Examples
 
