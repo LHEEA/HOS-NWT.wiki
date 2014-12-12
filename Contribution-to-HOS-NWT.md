@@ -24,12 +24,9 @@ This contains different test-cases with reference solutions (`Ref_data` sub-dire
 ### Linux/Unix environment
 The execution of all benchmarks and automatic vizualisation of results (using Tecplot) is made with following instructions, using shell files:
 * 2D configuration
-
-> sh benchmark.sh
-
+	*  `sh benchmark.sh`
 * 3D configuration
-
-> sh benchmark_3D.sh
+	* `sh benchmark_3D.sh`
 
 ### Windows environment
 The program has to be executed in command-line in each directory mentioned previously and results compared to reference data. This may be done using Tecplot's layouts (`.lay` file) located in each test-case.
