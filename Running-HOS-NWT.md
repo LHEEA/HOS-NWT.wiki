@@ -22,7 +22,7 @@ At first, user has to set values of integers n1, n2, M, p1 and p2 in `common_var
 
 The input file has the following form and is assumed to be named `input_HOS-NWT.dat`
 
-![input file](http://i.imgur.com/sfrWjwu.png?2)    
+![input file](http://i.imgur.com/0wyms8s.png?1)    
 
 ### Tank dimension
 
@@ -65,7 +65,6 @@ The input file has the following form and is assumed to be named `input_HOS-NWT.
 * `d_hinge` defines for hinged wavemaker the rotation axis distance (from bottom, d_hinge >= 0)
 * `iramp` specifies the possible use of time ramp on wavemaker movement at beginning of simulation (iramp /= 0) and its shape (1: linear, 2: 2nd order polynom, 4: 4th order polynom)
 * `Tramp` is the duration (in s) of the time ramp on wavemaker movement at beginning of simulation
-* `T_stop` is the duration (in s) of the simulation (and of the wavemaker movement) 
 
 ### Numerical beach
 
@@ -82,6 +81,7 @@ The input file has the following form and is assumed to be named `input_HOS-NWT.
 
 ### Time-integration
 
+* `T_stop` is the duration (in s) of the simulation (and of the wavemaker movement)
 * `toler` gives the tolerance of the adaptative Runge-Kutta scheme
 * `f_out` gives the output frequency (in Hz)
 
