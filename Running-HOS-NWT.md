@@ -22,7 +22,7 @@ At first, user has to set values of integers n1, n2, M, p1 and p2 in `common_var
 
 The input file has the following form and is assumed to be named `input_HOS-NWT.dat`
 
-![input file](http://i.imgur.com/0wyms8s.png?1)    
+![input file](http://i.imgur.com/XDcu1ni.png?1)    
 
 ### Tank dimension
 
