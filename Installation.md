@@ -5,9 +5,14 @@ Code development uses Git for version control. If you wish to contribute to code
 
 ## Linux/Unix environment
 
-A `Makefile` is provided with the source code for compiling HOS-ocean in Linux/Unix environment. The GNU Fortran compiler gfortran or Intel Fortran compiler ifort shall be used. Other Fortran compilers may be used with small adjustments of compiler options, libraries...
+A `Makefile` is provided with the source code for compiling HOS-ocean in Linux/Unix environment. The GNU Fortran compiler gfortran shall be used. Other Fortran compilers may be used with small adjustments of compiler options, libraries...
 
 `Makefile` makes use of executable `makedepf90` to extract automatic dependencies available [here](http://personal.inet.fi/private/erikedelmann/makedepf90/)
+
+#### Intel Fortran compiler (ifort)
+
+Intel Fortran compiler ifort have been tested and may be used with the following adjustment (due to non-standard random number generation). In file `initial_condition.f90` a USE statement has to be added at the beginning of module:
+> USE IFPORT, only:RAND
 
 ## Windows environment
 
