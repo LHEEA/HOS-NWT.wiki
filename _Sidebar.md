@@ -6,7 +6,7 @@
 
 * [[Input file|Running HOS NWT#input file]]
 
-* [[Output file|Running HOS NWT#output file]]
+* [[Output files|Running HOS NWT#output files]]
 
 **[[Post processing]]**
 
