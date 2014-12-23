@@ -22,7 +22,6 @@ Description of compilation, linking... with Windows environment will be complete
 
 Different external libraries are needed for the compilation of HOS-ocean
 * FFTW 3.3.4: available [here](http://www.fftw.org/download.html)
-* BLAS: available [here](http://www.netlib.org/blas/)
 * LAPACK: available [here](http://www.netlib.org/lapack/)
 
 ### Linux/Unix users
