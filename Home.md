@@ -1,4 +1,4 @@
-# HOS-Ocean
+# HOS-NWT
 
 ![Wave Tank](https://lheea.ec-nantes.fr/lib/exe/fetch.php/emo/hos-nwt/wave_tank.png?w=375&tok=d40070)
 ![Wavemaker shape](https://lheea.ec-nantes.fr/lib/exe/fetch.php/emo/hos-nwt/wmk_shape.png?w=300&tok=5ed5d0)
