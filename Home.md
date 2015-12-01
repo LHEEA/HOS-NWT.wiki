@@ -43,3 +43,5 @@ This program is free software: you can redistribute it and/or modify it under th
 Download of latest release version is available [here](https://github.com/LHEEA/HOS-NWT/releases).
 
 Developers are welcome to contribute, cloning is available from the main GitHub page for HOS-ocean: [here](https://github.com/LHEEA/HOS-NWT).
+
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-main?pixel)
