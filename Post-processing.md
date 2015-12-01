@@ -61,3 +61,5 @@ We refer to the following publications for details about the SWENS coupling stra
 * Monroy, C., Ducrozet, G., Bonnefoy, F., Babarit, A., Gentaz, L., Ferrant, P., RANS Simulations of a calm buoy in regular and irregular seas using the SWENSE method, _International Journal of Offshore and Polar Engineering_, Vol. 21, No 4, 264-271, 2011.
 * Luquet, R., Gentaz, L., Ferrant, P., Alessandrini, B., Viscous flow simulation past a ship in waves using the SWENSE approach, _25th Symposium on Naval Hydrodynamics_, St. John’s, Canada, 2004
 * Ferrant, P., Gentaz, L., Alessandrini, B., Le Touzé, D., A potential / RANSE approach for regular water wave diffraction about 2D structures, _Ship Technology Research_, Vol. 50, No 4, 2003.
+
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-post-processing?pixel)
