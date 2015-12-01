@@ -32,3 +32,5 @@ The execution of all benchmarks and automatic vizualisation of results (using Te
 The program has to be executed in command-line in each directory mentioned previously and results compared to reference data. This may be done using Tecplot's layouts (`.lay` file) located in each test-case.
  
 TO BE COMPLETED
+
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-contribution?pixel)
