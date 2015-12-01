@@ -105,3 +105,5 @@ Some input files examples are available in the `Benchmark` directory
 ## Important notice
 
 For irregular wave motion (_i.e._ icase=3, 31, 32, 33, 4 or 41), the description of wavemaker motion is filtered above a cut-off limit of 4Hz. In usual test cases, this is not a problem since HOS-NWT is dedicated to the generation and propagation of gravity waves (no capillary effects taken into account): waves with frequencies higher than 4Hz could not be considered pure gravity waves. However, this may be changed in `wavemaking_HOS.f90`file for specific purpose.
+
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-running?pixel)
