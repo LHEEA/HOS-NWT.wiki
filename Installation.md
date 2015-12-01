@@ -32,3 +32,5 @@ The location of the compiled libraries have to be specified in the `Makefile` un
 ### Windows users and other platforms
 
 To be completed
+
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-installation?pixel)
