@@ -33,3 +33,5 @@ This is the basic description of wavemaker motion using file. The HOS-NWT's user
 ## .txt file (icase=31, 32 or 33)
 
 This configuration is specific to the wave tanks of Ecole Centrale Nantes (ocean wave basin or towing tank) or tanks using same control software of wavemaker motion. The wavemaker motion control software developed by Edinburgh Designs Limited allows a specific output under `.txt`file format which may be given as input to HOS-NWT. This way, the reproduction of an experiment conducted is those tanks is straightforward, using the exact same wavemaker motion in physical wave basin and the Numerical Wave Tank.
+
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-wavemaker-motion?pixel)
