@@ -44,4 +44,9 @@ Download of latest release version is available [here](https://github.com/LHEEA/
 
 Developers are welcome to contribute, cloning is available from the main GitHub page for HOS-ocean: [here](https://github.com/LHEEA/HOS-NWT).
 
+
+#### Supplementary information
+
+Note that a numerical model based on the HOS method and dedicated to the propagation of non-linear wave fields in open ocean, namely HOS-ocean, is also available [here](https://github.com/LHEEA/HOS-ocean/wiki).
+
 ![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-NWT/wiki-main?pixel)
