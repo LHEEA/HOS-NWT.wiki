@@ -1,10 +1,10 @@
 # HOS-NWT
 
-![Wave Tank](https://lheea.ec-nantes.fr/lib/exe/fetch.php/emo/hos-nwt/wave_tank.png?w=375&tok=d40070)
-![Wavemaker shape](https://lheea.ec-nantes.fr/lib/exe/fetch.php/emo/hos-nwt/wmk_shape.png?w=300&tok=5ed5d0)
+![Wave Tank](https://lheea.ec-nantes.fr/medias/photo/hos-nwt-1_1491552316598-png)
+![Wavemaker shape](https://lheea.ec-nantes.fr/medias/photo/hos-nwt-2_1491552400967-png)
 
-![3D focused wave](https://lheea.ec-nantes.fr/lib/exe/fetch.php/emo/hos-nwt/focusing_3d.png?w=400&tok=e65ab8)
-![3D focused wave elevation](https://lheea.ec-nantes.fr/lib/exe/fetch.php/emo/hos-nwt/focusing_3d_elevation.png?w=400&tok=536ed4)
+![3D focused wave](https://lheea.ec-nantes.fr/medias/photo/hos-nwt-3_1491552425789-png)
+![3D focused wave elevation](https://lheea.ec-nantes.fr/medias/photo/hos-nwt-4_1491552448398-png)
 
 HOS-NWT is a Numerical Wave Tank based on the High-Order Spectral (HOS) method. It is dedicated to the generation and propagation of highly non-linear wave fields in wave basins with arbitrary constant depth. The proposed model reproduce all features of an ocean wave basin: directional wavemaker, reflective walls and absorbing beach. HOS-NWT takes into account free surface nonlinearities as well as wavemaker ones. It has been developed at Ecole Centrale de Nantes for 10 years and is used in several research projects. 
 
