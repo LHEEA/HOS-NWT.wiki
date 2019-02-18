@@ -46,10 +46,10 @@ The input file has the following form and is assumed to be named `input_HOS-NWT.
 * icase = 3 and 31 and 32 and 33 : File case
 	* Wavemaker movement is deduced from input file named 'file_name'
 	* Fine description wavemaker motion description in input files may be found [[here|Wavemaker motion from file]]
-		* 3.  - _file_name.dat_ describes the frequency components of wavemaker movement and _file_name.cfg_ describes the configuration of wavemaker
-		* 31. - _file_name.txt_ is an output of control software used in ECN Wave Basin
-		* 32. - _file_name.txt_ is an output of control software used in ECN Towing Tank
-		* 33. - _file_name.txt_ is an output of control software used in other tanks
+		* icase=3. - _file_name.dat_ describes the frequency components of wavemaker movement and _file_name.cfg_ describes the configuration of wavemaker
+		* icase=31. - _file_name.txt_ is an output of control software used in ECN Wave Basin
+		* icase=32. - _file_name.txt_ is an output of control software used in ECN Towing Tank
+		* icase=33. - _file_name.txt_ is an output of control software used in other tanks
 	* `i_cut` specifies if a frequency cut off is used (i_cut=1) or not. Latter is defined by low `nuc_low` and high `nuc_high` cut-off frequency
 
 * icase = 4 and 41 : Irregular wave
